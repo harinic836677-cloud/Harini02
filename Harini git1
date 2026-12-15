@@ -1,0 +1,5 @@
+git --version
+  mkdir git-haru
+  cd git-haru
+  git init
+echo hello git>sample.txt
